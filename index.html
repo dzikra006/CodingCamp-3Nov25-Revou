@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+   <!--Link css-->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Link Tailwind css-->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Link Footer-->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awes ome/6.5.0/css/all.min.css">
+</head>
+<body class="bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white font-sans">
+   <!-- Header-->
+    <header class="main-header">
+        <!--logo-->
+         <div class="logo">
+           <img src="img/dilla.jpeg" class="w-19 h-19 rounded-full object-cover" alt="logo">
+         </div>
+        <!-- Navigation Menu-->
+         <nav>
+            <a class="border rounded p-1" href="#Home-page">Home</a>
+            <a class="border rounded p-1" href="#Our-Profile-page">Our Profile</a>
+            <a class="border rounded p-1" href="#Portfolio-page">Portfolio</a>
+            <a class="border rounded p-1" href="#Message-us-page">Message Us</a>
+         </nav>
+    </header>
+         </nav>
+    </header>
+  <!--Main Content-->
+     <main> 
+        <!-- Home-->
+            <section id="Home-page" class="flex flex-col md:flek-row items-center justify-center justify-between min-h-screen bg-gradient-to-b from-gray-900 to-gray-800 text-white px-6 md:px-16">
+              <!-- Img -->
+                <div class="w-full md:w-1/2 flex justify-center">
+                  <img src="img/homepage.jpeg" alt="Profile" class="rounded-2xl shadow-2xl w-75 h-75 object-cover"/>
+                </div>
+                <hr/>
+              <!-- Teks kanan-->
+                <div class="w-full md:w-1/2 text-center md:text-left mb-10 md:mb-0">
+                  <h1 class="text-5xl md:text-6xl font-extrabold mb-4" id="welcome-speech">Welcome to My <span class="text-indigo-400">Portfolio</span></h1>
+                  <p class="text-gray-300 text-lg leading-relaxed mb-6">Explore my projects, skills, and creative works that showcase my passion for technology and design.Turning ideas into beautiful and functional digital experiences.</p>
+                  <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#Home-page" class="bg-indigo-500 hover:bg-indigo-600 px-6 py-3 rounded-full txt-white font-semibold transition">Explore Now</a>
+                    <a href="#" class="border border-indigo-400 hover:text-white px-6 py-3 rounded-full font-semibold transition">Play Vidio</a>
+                  </div>
+                </div>
+            </section>
+        <!-- Our Profile Page-->
+            <section id="Our-Profile-page" class="min-h-[500px] flex flex-col md:flex-row items-center gap-10 bg-gradient-to-br from-slate-900 via-slate-800 t0-slate-900 text-slate-100 p-10 rounded-2xl shadow-lg">
+              <!-- img-->
+               <div class="w-48 h-48 rounded-full overflow-hidden shadow-xl ring-4 ring-emerald-400 hover:scale-150 transition-transform duration-300">
+                <img src="img/aboutme.jpeg" alt="About me" class="w-full h-full object-cover">
+               </div>
+
+              <!-- Teks -->
+               <div class="max-w-2xl">
+                <h2 class="text-3xl font-bold mb-4 borfer-b border-slate-700 pb-2">About Me</h2>
+                <p class="text-slate-300 leading-relaxed mb-4">Hallo!Saya <span class="text-emerald-400 font-semibold">Dzikra Nazwa</span> a passionate <span class="text-sky-400">Web Developer</span> who loves turning ideas into interactive
+                    digital experience. I enjoy creating clean, responsiv, and user-friendly websites that help people and business grow online.I focus on <span class="text-sky-400"> user inteerface</span> and performance so that every user can feel comfortable.</p>
+                <div class="flex flex-wrap gap-2 mb-6">
+                  <span class="bg-emerald-400 text-slate-900 px-3 py-1 rounded-full text-xs font-semibold">UI Design</span>
+                  <span class="bg-emerald-400 text-slate-900 px-3 py-1 rounded-full text-xs font-semibold">Fullstac</span>
+                  <span class="bg-emerald-400 text-slate-900 px-3 py-1 rounded-full text-xs font-semibold">Accessbility</span>
+                </div>
+                <a href="#our-profile-page" class="inline-block bg-gradient-to-r from-emerald-400 to-sky-500 text-slate-900 px-5 py-2 rounded-lg font-semibold shadow hover:opacity-90 transition">Explore My Work</a>
+               </div>
+            </section>
+        <!-- Portofolio Page-->
+            <section id="Portfolio-page" class="min-h-[500px] py-16 px-6 bg-slate-900 text-slate-100">
+              <div class="max-w-6xl mx-auto text-center">
+                 <h2 class="text-3xl font-bold mb-4">My Portfolio</h2>
+                 <p class="text-slate-400 mb-10">Some of the projects I've worked on - from web design and landing pages to interactive.</p>
+              <!-- Grid Project -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8">
+              <!-- Project 1 -->
+                <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+                  <img src="img/project1.jpeg" alt="Fashion Store Website" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
+                 <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-center items-center text-center p-4">
+                   <h3 class="text-xl font-semibold mb-2">Zinafa Store Website</h3>
+                   <p class="text-sm text-slate-300">An e-commerce website for a fashion brand, featuring a clean catalog layout and an easy order sytem.</p>
+                  </div>
+               </div>
+             <!-- Project 2 -->
+                 <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+                     <img src="img/project2.jpeg" alt="Portfolio Website" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
+                   <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-center items-center text-center p-4">
+                      <h3 class="text-xl font-semibold mb-2">Weather App Website</h3>
+                       <p class="text-sm text-slate-300">A real-time weather web app that displays temerature, humadity,and forecast data using a modern and minimal interface.</p>
+                    </div>
+                 </div>
+              <!-- Project 3 -->
+                 <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+                    <img src="img/project3.jpeg" alt="UI Dashboard Design" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
+                   <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-center items-center text-center p-4">
+                     <h3 class="text-xl font-semibold mb-2">UI Dashboard Design</h3>
+                     <p class="text-sm text-slate-300">A modern dashboard design focused on clean visusls,easy navigation,and smooth user experience.</p>
+                   </div>
+                 </div>
+              <!-- Project 4 -->
+                  <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+                     <img src="img/project4.jpeg" alt="Landing Page" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
+                   <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-500 flex flex-col justify-center items-center text-center p-4">
+                      <h3 class="text-xl font-semibold mb-2">Landing Page Product</h3>
+                      <p class="text-sm text-slate-300">A product landing page with strong CTAs,smooth animations,and a visually appealing layout.</p>
+                   </div>
+                 </div>
+             </div>
+             </div>
+           </section>
+        <!-- Message Us Page-->
+         <section id="Message-us-page" class="min-h-[500px] text-center">
+                <header>
+                  <h2 class="text-xl font-bold">Message Us</h2>
+                  <p class="mt-2">Have something to say? Let's talk!Drop your message below and I'll get back to you as soon as possibile</p>
+                </header>
+            <form class="w-full flex justify-center mt-6">
+                <table class="w-[80%] md:w-[60%] border border-black-300 rounded-lg overflow-hidden">
+                     <tbody>
+                        <tr class="border-b border-black-300">
+                          <td class="p-3 font-medium text-black-700 w-24">Name</td>
+                        <td class="p-3">
+                          <input type="text" name="name" placeholder="Enter your name"
+                              class="w-full border border-balck-300 rounded-md px-3 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+                        </td>
+                        </tr>
+
+                        <tr class="border-b border-black-300">
+                          <td class="p-3 font-medium text-black-700">Email</td>
+                        <td class="p-3">
+                          <input type="email" name="email" placeholder="Enter your email"
+                              class="w-full border border-black-300 rounded-md px-3 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+                        </td>
+                        </tr>
+
+                        <tr class="border-b border-black-300">
+                           <td class="p-3 font-medium text-black-700 align-top">Message</td>
+                           <td class="p-3">
+                           <textarea name="message" placeholder="Write your message"
+                             class="w-full border border-black-300 rounded-md px-3 py-2 h-24 focus:ring-2 focus:ring-blue-500 outline-none"></textarea>
+                           </td>
+                        </tr>
+
+                        <tr>
+                           <td colspan="2" class="p-3 text-center">
+                              <button type="submit"
+                                  class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700 transition">
+                                       Submit</button>
+                          </td>
+                        </tr>
+                    </tbody>
+                </table>
+           </form>
+        </section>
+
+     </main>
+     <hr/>
+   <!--Footer--> 
+     <footer class="bg-slate-950 text-slate-300 py-10 mt-16">
+       <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+         <!-- Left Section -->
+           <div class="text-center md:text-left">
+              <h3 class="text-2xl font-bold text-slate-100">Dzikra Nazwa</h3>
+              <p class="text-slate-400 text-sm mt-1">Front-End Developer & UI Designer</p>
+           </div>
+         <!-- Social Media Icons -->
+           <div class="flex space-x-6 text-xl">
+              <a href="#" class="hover:text-indigo-400 transition-colors duration-300"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="hover:text-blue-400 transition-colors duration-300"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="hover:text-sky-500 transition-colors duration-300"><i class="fab fa-linkedin"></i></a>
+              <a href="#" class="hover:text-pink-500 transition-colors duration-300"><i class="fab fa-dribbble"></i></a>
+           </div>
+          <!-- Right Section -->
+            <div class="text-center md:text-right text-sm text-slate-500"> © 2025 Dzikra Nazwa. All rights reserved.</div>
+       </div>
+          <!-- Divider Line -->
+            <div class="mt-8 border-t border-slate-700 pt-6 text-center text-xs text-slate-500">Built with 💻 using <span class="text-indigo-400">HTML</span> & <span class="text-sky-400">Tailwind CSS</span>.</div>
+    </footer>
+  <!-- Js External File link-->
+     <script src="js/script.js"></script>
+</body>
+</html>
